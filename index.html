@@ -211,5 +211,36 @@ if (prayerCard) {
     });
 }
 </script>
+<div class="card">
+<h2>🌸 أتممت أذكاري؟</h2>
+
+<button onclick="celebrateAzkar()">
+أتممت الأذكار 🤍
+</button>
+
+<p id="azkarMessage"></p>
+</div>
+
+<script>
+function celebrateAzkar() {
+    document.getElementById("azkarMessage").innerHTML =
+    "🎉 ما شاء الله! أتممت أذكارك 🤍<br>طوبى لقلبٍ جعل ذكر الله أنيسه، جعل الله يومك مليئًا بالبركة والطمأنينة.";
+
+    for (let i = 0; i < 35; i++) {
+        let item = document.createElement("div");
+        item.innerHTML = ["🎉","🌸","✨","🤍"][Math.floor(Math.random()*4)];
+
+        item.style.position = "fixed";
+        item.style.left = Math.random()*100+"vw";
+        item.style.top = Math.random()*100+"vh";
+        item.style.fontSize = "30px";
+        item.style.zIndex = "9999";
+
+        document.body.appendChild(item);
+
+        setTimeout(() => item.remove(), 3000);
+    }
+}
+</script>
 </body>
 </html>
