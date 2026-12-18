@@ -175,5 +175,41 @@ function reset(id) {
 
 <p>رضيت بالله ربًا، وبالإسلام دينًا، وبمحمد ﷺ نبيًا.</p>
 </div>
+<script>
+const prayerCard = [...document.querySelectorAll('.card')]
+.find(card => card.innerText.includes('جدول متابعة الصلاة'));
+
+if (prayerCard) {
+    const boxes = prayerCard.querySelectorAll('input[type="checkbox"]');
+
+    boxes.forEach(box => {
+        box.addEventListener('change', () => {
+
+            if ([...boxes].every(b => b.checked)) {
+
+                alert('🎉🎊 ما شاء الله! أتممتِ الصلوات الخمس 🤍\nتقبّل الله منكِ، وجعل الصلاة نورًا لقلبكِ.');
+
+                for (let i = 0; i < 20; i++) {
+                    const emoji = document.createElement('div');
+                    emoji.innerText = '🎉';
+                    emoji.style.position = 'fixed';
+                    emoji.style.left = Math.random() * 100 + 'vw';
+                    emoji.style.top = Math.random() * 100 + 'vh';
+                    emoji.style.fontSize = '30px';
+                    emoji.style.zIndex = '9999';
+
+                    document.body.appendChild(emoji);
+
+                    setTimeout(() => emoji.remove(), 2000);
+                }
+
+            } else {
+                alert('🤍 لا بأس، استمري في طريقك إلى الله.\nربنا يعينك على المحافظة على الصلاة.');
+            }
+
+        });
+    });
+}
+</script>
 </body>
 </html>
