@@ -259,5 +259,71 @@ document.querySelectorAll('.card button').forEach(button => {
     });
 });
 </script>
+<div class="card">
+<h2>🤍 الصلاة على النبي ﷺ</h2>
+
+<p>قال رسول الله ﷺ:
+«من صلى عليّ صلاة صلى الله عليه بها عشرًا»</p>
+
+<p>اللهم صل وسلم وبارك على نبينا محمد ﷺ</p>
+
+<div class="number" id="salawatCount">0</div>
+
+<button onclick="addSalawat()">صلِّ على النبي ﷺ</button>
+<button onclick="resetSalawat()">إعادة العداد</button>
+
+<p id="salawatMessage"></p>
+</div>
+
+<script>
+let salawat = 0;
+
+function addSalawat() {
+salawat++;
+document.getElementById("salawatCount").innerText = salawat;
+
+if (salawat % 10 === 0) {
+document.getElementById("salawatMessage").innerHTML =
+"🎉 ما شاء الله! أتممت 10 صلوات على النبي ﷺ، جعل الله قلبك عامرًا بحبه وذكره 🤍";
+}
+}
+
+function resetSalawat() {
+salawat = 0;
+document.getElementById("salawatCount").innerText = 0;
+document.getElementById("salawatMessage").innerText = "";
+}
+</script>
+<div class="card">
+<h2>🤍 رسالة من صاحبة الموقع</h2>
+
+<p>
+أنا صاحبة هذا الموقع، أنشأته محبةً في نشر الخير والذكر،
+ورجاءً أن يكون صدقةً عني وعن أهلي وأصدقائي.
+</p>
+
+<p>
+أسألكم الدعاء لي ولوالديّ وأهلي وأصدقائي،
+وأن يجعل الله لنا من كل ضيق مخرجًا.
+</p>
+
+<h3>🤲 دعوة لا تنسوني منها</h3>
+
+<p>
+اللهم وفقني أنا وأصدقائي في اختبار القدرات،
+وارزقنا الدرجات العالية والنتائج التي تفرح قلوبنا،
+وافتح لنا أبواب التوفيق والنجاح،
+ولا تضيع لنا تعبًا ولا جهدًا.
+</p>
+
+<p>
+اللهم اشرح صدورنا ويسّر أمورنا،
+واجعل مستقبلنا أجمل مما نتمنى.
+</p>
+
+<p>
+ولا تنسوني من صالح دعائكم 🤍
+</p>
+</div>
 </body>
 </html>
