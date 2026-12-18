@@ -244,5 +244,20 @@ function celebrateAzkar() {
 </script>
 <script data-goatcounter="https://janaabdelaziz12.goatcounter.com/count"
 async src="//gc.zgo.at/count.js"></script>
+<script>
+document.querySelectorAll('.card button').forEach(button => {
+    if (!button.innerText.includes('سبّح')) return;
+
+    let count = 0;
+    button.addEventListener('click', function() {
+        count++;
+
+        if (count === 10) {
+            alert('🎉🎊 ما شاء الله! أتممت 10 تسبيحات 🤍\nجعل الله لسانك عامرًا بذكره وقلبك مطمئنًا به.');
+            count = 0;
+        }
+    });
+});
+</script>
 </body>
 </html>
