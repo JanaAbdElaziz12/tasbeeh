@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>لعلها نجاة 🤍</title>
+
+<style>
+body {
+    background: #fff5f8;
+    font-family: Arial;
+    text-align: center;
+    color: #755568;
+    padding: 20px;
+}
+
+h1 {
+    color: #c77da5;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin: 15px auto;
+    border-radius: 20px;
+    max-width: 400px;
+    box-shadow: 0 3px 10px #ead6e1;
+}
+
+button {
+    background: #e8b8d0;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 15px;
+    font-size: 18px;
+    margin: 8px;
+    color: #59394d;
+}
+
+.number {
+    font-size: 35px;
+    color: #c77da5;
+}
+</style>
+</head>
+
+<body>
+
+<h1>༺ لعلّها نجاة 🤍 ༻</h1>
+
+<p>صدقة عني وعن أهلي</p>
+
+<p>اللهم اجعل هذا العمل خالصًا لوجهك الكريم، وانفع به كل من ذكرك.</p>
+
+<div class="card">
+<h2>📿 سبحان الله</h2>
+<div class="number" id="count1">0</div>
+<button onclick="add('count1')">سبّح 🤍</button>
+<button onclick="reset('count1')">إعادة</button>
+</div>
+
+<div class="card">
+<h2>🌷 الحمد لله</h2>
+<div class="number" id="count2">0</div>
+<button onclick="add('count2')">احمد الله 🤍</button>
+<button onclick="reset('count2')">إعادة</button>
+</div>
+
+<div class="card">
+<h2>✨ الله أكبر</h2>
+<div class="number" id="count3">0</div>
+<button onclick="add('count3')">كبّر 🤍</button>
+<button onclick="reset('count3')">إعادة</button>
+</div>
+
+<div class="card">
+<h2>🤍 أستغفر الله</h2>
+<div class="number" id="count4">0</div>
+<button onclick="add('count4')">استغفر 🤍</button>
+<button onclick="reset('count4')">إعادة</button>
+</div>
+
+<script>
+function add(id) {
+    let number = document.getElementById(id);
+    number.innerText = Number(number.innerText) + 1;
+}
+
+function reset(id) {
+    document.getElementById(id).innerText = 0;
+}
+</script>
+
+</body>
+</html>
